@@ -23,7 +23,7 @@ And there is also the flag **is_admin** in _users_ table, which will make a user
    * **manage** everything and anything related to that particular conference
    * **modify the roles** for that conference, eg remove or add organizers / CfP members / etc.
    * **create** a **new** conference
-
+   * **index** and **show** users
 3. **CfP**: (must be added manually by an organizer)
 
    A CfP committee member can **manage** everything about:
@@ -35,12 +35,18 @@ And there is also the flag **is_admin** in _users_ table, which will make a user
      * Email Settings
      * Rooms
      * Commercials for proposals
+   And also:
+     * **index** and **show** users
 
 4. **Info Desk**: (must be added manually by an organizer)
 
    An Info Desk team member can **manage** everything about: 
      * Registrations
      * Questions
+
+   And also:
+    * **index** and **show** users
+
 5. **Volunteers Coordinator**: (must be added manually by an organizer)
 
    A volunteers coordinator can **manage** everything about:
@@ -48,4 +54,7 @@ And there is also the flag **is_admin** in _users_ table, which will make a user
      * Vday
      
     ( That's the information for volunteering. )
+
+   And also:
+     * **index** and **show** users
   
