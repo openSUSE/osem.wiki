@@ -1,21 +1,15 @@
 OSEM comes with role-based administration for the conferences.
 The roles can be actionable or not. The capabilities of each actionable role are defined in models/ability.rb
 
-**Actionable Roles** offer extra capabilities to the users (customized access to the admin panel, due to different permissions in https://github.com/openSUSE/osem/blob/master/app/models/ability.rb)
+** Roles** offer extra capabilities to the users (customized access to the admin panel, due to different permissions in https://github.com/openSUSE/osem/blob/master/app/models/ability.rb)
 
-**Labels** are merely informative and will produce a label next to the user in the 'registrations' page.
-
-The available roles are:
-
-LABELS: Attendee, Volunteer, Speaker, Sponsor, Press, Keynote Speaker
-
-ACTIONABLES: Organizer, CfP, Info Desk, Volunteers Coordinator
+ROLES: Organizer, CfP, Info Desk, Volunteers Coordinator
 
 And there is also the flag **is_admin** in _users_ table, which will make a user an _Admin_.
 
 1. **Admin**: is set automatically for the first user
 
-   An admin can **create a new conference** and **manage users**
+   An admin can **create a new conference** and **manage users** and **do everything** without the restrictions that other users have
 
 2. **Organizer**: is set automatically for the creator of a conference
 
