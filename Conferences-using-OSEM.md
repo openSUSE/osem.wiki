@@ -1,7 +1,8 @@
-* https://events.opensuse.org/
-* https://osem.seagl.org
-* https://osem.hackbeach.in/ for hackbeach and hackhills
-* https://en.ogpsummit.org/osem
-* https://ecsl2017.softwarelibre.ca/registro/
+* [openSUSE Conference](https://events.opensuse.org)
+* [Seattle GNU/Linux Conference](https://osem.seagl.org)
+* [Hackbeach](https://osem.hackbeach.in)
+* [Open Government Partnership (OGP) Global Summit](https://en.ogpsummit.org/osem)
+* [PGConf US](https://pgconf.us/)
+* [freenode #live](http://freenode.live/)
 
 If you are using OSEM, and your conference doesn't show up here, drop us an [email](mailto:info@osem.io)!
