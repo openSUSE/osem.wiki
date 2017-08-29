@@ -1,5 +1,3 @@
-# Documenting roles in OSEM
-
 The following document describes various roles in OSEM and their current permissions to handle settings in the admin side of the application. 
 
 ## Organization level role
