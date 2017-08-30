@@ -42,8 +42,6 @@ Therefore, the organization admin also has full access to the following parts fo
 | Tracks| :+1: | :+1: |:+1: | :+1: |
 | Users
 | User roles| :+1: | :+1: |:+1: | :+1: |
-| Vchoices| :+1: | :+1: |:+1: | :+1: |
-| Vdays| :+1: | :+1: |:+1: | :+1: |
 | Venues| :+1: | :+1: |:+1: | :+1: |
 | Visits| :+1: | :+1: |:+1: | :+1: |
 
@@ -93,8 +91,6 @@ An organizer of a conference has full access to the following parts within his/h
 | Tracks| :+1: | :+1: |:+1: | :+1: |
 | Users
 | User roles| :+1: | :+1: |:+1: | :+1: |
-| Vchoices| :+1: | :+1: |:+1: | :+1: |
-| Vdays| :+1: | :+1: |:+1: | :+1: |
 | Venues| :+1: | :+1: |:+1: | :+1: |
 | Visits| :+1: | :+1: |:+1: | :+1: |
 
@@ -140,7 +136,7 @@ The following are the permissions of a user  with CFP role for his/her __own con
 | User roles| :+1:* | :+1:* |:+1: | :+1:* |
 | Venues
 
-:+1:* : Only for users wih role CFP.
+:+1:* : Can only add the role **CfP** to users Only for users wih role CFP.
 ### Track organizers
 
 | Features | Create | Update | Show | Destroy |
@@ -155,14 +151,14 @@ The following are the permissions of a user  with CFP role for his/her __own con
 | Contacts
 | Difficulty levels
 | Email settings
-| Event| :+1:** | :+1:** | :+1:** | :+1:** |
+| Event| :+1:** | :+1:** | :+1:** | |
 | Event types
 | Lodgings
 | Payments
 | Programs||| :+1: ||
-| Registrations| :+1: | :+1: |:+1: | :+1: |
+| Registrations|  |  | |  |
 | Registration periods
-| Resources|| :+1: |:+1: | :+1: |
+| Resources|| | |  |
 | Rooms
 | Schedules| :+1:** |:+1:** | :+1:** | :+1:** |
 | Splashpages
@@ -178,7 +174,7 @@ The following are the permissions of a user  with CFP role for his/her __own con
 | Venues
 
 :+1:* : Only for users wih role Track Organizer.  
-:+1:** : Only for those that belongs to the track of Track Organizer
+:+1:** : Only if event that belongs to the track(s) of the Track Organizer
 
 ### Info desk role
 
@@ -215,7 +211,7 @@ The following are the permissions of a user with Info Desk role for his/her __ow
 | Targets
 | Tickets
 | Ticket purchases
-| Tracks| :+1: | :+1: |:+1: | :+1: |
+| Tracks| 
 | Users
 | User roles| :+1:* | :+1:* |:+1: | :+1:* |
 | Venues
