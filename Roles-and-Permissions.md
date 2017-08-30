@@ -1,11 +1,27 @@
-The following document describes various roles in OSEM and their current permissions to handle settings in the admin side of the application. 
+The following document describes the various roles in OSEM and their current permissions to handle settings in the admin side of the application. 
+
+## General Info
+OSEM comes with role-based administration for the conferences. 
+
+Except for roles, there is also the `is_admin` attribute in User model, which gives the user access everywhere.
+
+### Role Definition
+
+Roles are defined in 
+* app/models/ability.rb for users without a role, and in
+* app/models/admin_ability.rb for users with role(s)
+
+### User Roles
+* You can see a user's roles in `admin/users#show`, if you have the `is_admin` flag enabled.
+* You can see all roles, and their users, for a specific conference from `admin/roles#index` and `admin/roles#show` 
+(Follow the link _Roles_ found at the bottom of the left sidebar menu in admin area)
 
 ## Organization level role
 
 ### Organization admin
 Organization administrators in OSEM are administrators of a particular organization. Being the administrator of the organization which hosts different conferences, the organization admins have the right to manage their own organization which includes all the conferences hosted by their organization. An organization itself can have multiple organization admins.
 
-Therefore, the organization admin also has full access to the following parts for __all conferences within his/her organization__ in the admin side:
+Therefore, on the admin side, the organization admins have full access to the following parts of __all conferences within their organization__:
 
 | Features | Create | Update | Show | Destroy |
 | :-------- | :-------: | :-------: |:-------:|:-------|
@@ -45,7 +61,7 @@ Therefore, the organization admin also has full access to the following parts fo
 | Venues| :+1: | :+1: |:+1: | :+1: |
 | Visits| :+1: | :+1: |:+1: | :+1: |
 
-:+1:* : Only for the organization it belongs to
+:+1:* : Only for the organization(s) the user has the organization_admin role
   
 ## Conference level role
 
@@ -53,7 +69,7 @@ Therefore, the organization admin also has full access to the following parts fo
 
 Organizers are the people who host a particular conference. Organizers are different than organization admin as organizers are restricted to a particular conference only. A conference itself can have multiple organizers.
 
-An organizer of a conference has full access to the following parts within his/her __own conference__ in the admin side:
+Organizers of a conference have full access to the following parts within their __own conference__ in the admin side:
 
 | Features | Create | Update | Show | Destroy |
 | :-------- | :-------: | :-------:|:-------:|:-------|
