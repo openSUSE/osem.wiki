@@ -1,4 +1,4 @@
-The following document describes the various roles in OSEM and their current permissions to handle settings in the admin side of the application. 
+The following document describes the various roles in OSEM and their current permissions to handle settings on the admin side of the application. 
 
 ## General Info
 OSEM comes with role-based administration for the conferences. 
@@ -21,7 +21,7 @@ Roles are defined in
 ### Organization admin
 Organization administrators in OSEM are administrators of a particular organization. Being the administrator of the organization which hosts different conferences, the organization admins have the right to manage their own organization which includes all the conferences hosted by their organization. An organization itself can have multiple organization admins.
 
-Therefore, on the admin side, the organization admins have full access to the following parts of __all conferences within their organization__:
+Therefore, organization admins have full access to the following parts of __all conferences within their organization__ on the admin side:
 
 | Features | Create | Update | Show | Destroy |
 | :-------- | :-------: | :-------: |:-------:|:-------|
@@ -69,7 +69,7 @@ Therefore, on the admin side, the organization admins have full access to the fo
 
 Organizers are the people who host a particular conference. Organizers are different than organization admin as organizers are restricted to a particular conference only. A conference itself can have multiple organizers.
 
-Organizers of a conference have full access to the following parts within their __own conference__ in the admin side:
+Organizers of a conference have full access to the following parts within their __own conference__ on the admin side:
 
 | Features | Create | Update | Show | Destroy |
 | :-------- | :-------: | :-------:|:-------:|:-------|
@@ -114,8 +114,7 @@ Organizers of a conference have full access to the following parts within their 
 
 A user with Call for papers role handles all the parts of the conference related to but not limited to hadling talks, events and schedules in the conference.
 
-The following are the permissions of a user  with CFP role for his/her __own conference__ in the admin side:
-
+The permissions of users with CFP role on the admin side are the following (permissions apply _only_ for the conferences, for which the users have the cfp role): 
 
 | Features | Create | Update | Show | Destroy |
 | :-------- | :-------: | :-------:|:-------:|:-------|
@@ -133,8 +132,8 @@ The following are the permissions of a user  with CFP role for his/her __own con
 | Event types| :+1: | :+1: |:+1: | :+1: |
 | Events registrations|||:+1: ||
 | Lodgings
-| payments| :+1: ||||
-| Programs| :+1: | :+1: |:+1: | :+1: |
+| payments| 
+| Programs| :+1: | :+1: |:+1: | |
 | Registrations
 | Registration periods
 | Resources|| :+1: |:+1: ||
@@ -154,6 +153,11 @@ The following are the permissions of a user  with CFP role for his/her __own con
 
 :+1:* : Can only add the role **CfP** to users Only for users wih role CFP.
 ### Track organizers
+It is possible to allow users to suggest, and organize, their own tracks within a conference. To do that, you can open the CfP for tracks. 
+
+Users with role track_organizer can handle all aspects of proposals that belong to a specific track, eg. accept/reject proposals, schedule them, etc. The role is assigned when a track is confirmed. ([Read more about the evaluation process](https://github.com/openSUSE/osem/wiki/Evaluation-of-proposals))
+
+The permissions for track_organizer role are the following:
 
 | Features | Create | Update | Show | Destroy |
 | :-------- | :-------: | :-------:|:-------:|:-------|
@@ -196,7 +200,7 @@ The following are the permissions of a user  with CFP role for his/her __own con
 
 Users with info desk roles are people handling the registration part of the conference. 
 
-The following are the permissions of a user with Info Desk role for his/her __own conference__ in the admin side:
+The following are the permissions of a user with Info Desk role for his/her __own conference__ on the admin side:
 
 | Features | Create | Update | Show | Destroy |
 | :-------- | :-------: | :-------:|:-------:|:-------|
