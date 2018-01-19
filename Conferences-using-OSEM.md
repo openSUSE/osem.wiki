@@ -2,7 +2,7 @@
 * [Seattle GNU/Linux Conference](https://osem.seagl.org)
 * [Hackbeach](https://osem.hackbeach.in)
 * [Open Government Partnership (OGP) Global Summit](https://en.ogpsummit.org/osem)
-* [PGConf US](https://pgconf.us/)
+* [The Postgres Conference Series](https://postgresconf.org)
 * [freenode #live](http://freenode.live/)
 * [LinuxFest Northwest 2018](https://2018.linuxfestnorthwest.org)
 
