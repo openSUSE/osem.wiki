@@ -1,6 +1,7 @@
 * [openSUSE Conference](https://events.opensuse.org)
 * [Seattle GNU/Linux Conference](https://osem.seagl.org)
 * [Hackbeach](https://osem.hackbeach.in)
+* [Hillhacks](https://osem.hillhacks.in) (hillhacks and hackbeach share the same install)
 * [Open Government Partnership (OGP) Global Summit](https://en.ogpsummit.org/osem)
 * [The Postgres Conference Series](https://postgresconf.org)
 * [freenode #live](http://freenode.live/)
