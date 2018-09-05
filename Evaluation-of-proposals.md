@@ -1,3 +1,0 @@
-Voting
-Commenting
-States
