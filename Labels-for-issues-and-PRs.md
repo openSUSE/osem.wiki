@@ -43,9 +43,19 @@ Related to rspec and Rubocop
 Our code needs to be re-written; to avoid code duplication, or make the code more readable, or do things in a simpler way!
 
 
+## test suite
+
+Related to Rubocop and RSpec.
+
+
 ## research :male_detective:
 
 Ideas to explore; and think if there is anything we want to include in our app.
+
+
+## depfu
+
+Automatic PRs to update gems
 
 
 ## Hacktoberfest
