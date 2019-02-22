@@ -43,6 +43,11 @@ Related to rspec and Rubocop
 Our code needs to be re-written; to avoid code duplication, or make the code more readable, or do things in a simpler way!
 
 
+## grooming
+
+This is working, but could look better, thus needs some attention and grooming.
+
+
 ## test suite
 
 Related to Rubocop and RSpec.
