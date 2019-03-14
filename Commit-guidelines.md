@@ -1,16 +1,25 @@
-Here are some tips to follow about your commits:
+Here are some tips to follow about your commits messages:
 
-* The **commit title** should be short and descriptive, and it should follow these rules:
-  * It should be the first line of the commit message
-  * It explains shortly (no longer than 50 characters) what the commit does
-  * It should be written in the imperative mood, starting with a word like 'Fix' or 'Add' or 'Change'
-  * It does not end with a period (.)
+## Leave a blank line between the commit subject and body
 
-* **Commit message**
-  * Leave a blank line between the commit title and the commit message
-  * It should have lines up to 72 characters
-  * It should reference the issue it addresses at the end of the message 
-    * Read more about it in: https://help.github.com/articles/closing-issues-via-commit-messages
-    * Ideally the issue reference will be added when your pull request is ready to be merged, so that we don't flood the issue with references, while working on the pull request
+Tools like rebase could not work properly otherwise.
 
-Read this [article](https://chris.beams.io/posts/git-commit/) for more information.
+## Mention related issues
+
+If this commit fixes an issue you need to [mention](https://help.github.com/articles/closing-issues-via-commit-messages) it like `Fixes #1234`. Ideally the reference will be added when your pull request is ready to be merged, so that we don't flood the issue with references, while working on the pull request
+
+## Give kudos to Co-authors
+
+If the commit has more than one author tag them with `Co-authored-by: name <name@example.com>`.
+
+## Line length
+The commit subject should not be longer than 50 characters and should not end with a period (.).
+Each line of the commit body should not be longer than 72 characters.
+
+## Wording
+Commit messages should be written in the imperative mood, starting with a word like 'Fix' or 'Add' or 'Change'
+
+## Links
+Want to know more about what people consider good commit message style? Read one
+
+- Chris Beams - [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
