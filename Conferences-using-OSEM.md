@@ -5,7 +5,7 @@
 * [Open Government Partnership (OGP) Global Summit](https://en.ogpsummit.org/osem)
 * [The Postgres Conference Series](https://postgresconf.org)
 * [freenode #live](http://freenode.live/)
-* [LinuxFest Northwest 2018](https://2018.linuxfestnorthwest.org)
+* [LinuxFest Northwest](https://linuxfestnorthwest.org/)
 * [FLOSSCon](https://www.flosscon.org)
 
 If you are using OSEM, and your conference doesn't show up here, drop us an [email](mailto:info@osem.io)!
