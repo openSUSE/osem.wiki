@@ -7,5 +7,6 @@
 * [freenode #live](http://freenode.live/)
 * [LinuxFest Northwest](https://linuxfestnorthwest.org/)
 * [FLOSSCon](https://www.flosscon.org)
+* [Snap!Con](https://snapcon.org)
 
 If you are using OSEM, and your conference doesn't show up here, drop us an [email](mailto:info@osem.io)!
